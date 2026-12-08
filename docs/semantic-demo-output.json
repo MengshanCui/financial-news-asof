@@ -1,0 +1,80 @@
+{
+  "example": "synthetic-only; lexical vectors are not BGE quality evidence",
+  "encoder": "synthetic-lexical-count-fixture",
+  "status": "COMPLETE",
+  "article_versions": 5,
+  "unique_vectors": 3,
+  "reused_exact_text_versions": 2,
+  "observed_before_backfill": [],
+  "publication_proxy_before_backfill": [
+    {
+      "article_id": "synthetic-a",
+      "version_id": 1,
+      "similarity": 0.480384,
+      "availability": "published_proxy",
+      "pit_verified": false
+    },
+    {
+      "article_id": "synthetic-b",
+      "version_id": 1,
+      "similarity": 0.480384,
+      "availability": "published_proxy",
+      "pit_verified": false
+    },
+    {
+      "article_id": "synthetic-c",
+      "version_id": 1,
+      "similarity": 0.0,
+      "availability": "published_proxy",
+      "pit_verified": false
+    }
+  ],
+  "observed_before_correction": [
+    {
+      "article_id": "synthetic-a",
+      "version_id": 1,
+      "similarity": 0.480384,
+      "availability": "observed",
+      "pit_verified": false
+    },
+    {
+      "article_id": "synthetic-b",
+      "version_id": 1,
+      "similarity": 0.480384,
+      "availability": "observed",
+      "pit_verified": false
+    },
+    {
+      "article_id": "synthetic-c",
+      "version_id": 1,
+      "similarity": 0.0,
+      "availability": "observed",
+      "pit_verified": false
+    }
+  ],
+  "observed_after_correction": [
+    {
+      "article_id": "synthetic-b",
+      "version_id": 1,
+      "similarity": 0.480384,
+      "availability": "observed",
+      "pit_verified": false
+    },
+    {
+      "article_id": "synthetic-a",
+      "version_id": 2,
+      "similarity": 0.0,
+      "availability": "observed",
+      "pit_verified": false
+    },
+    {
+      "article_id": "synthetic-c",
+      "version_id": 1,
+      "similarity": 0.0,
+      "availability": "observed",
+      "pit_verified": false
+    }
+  ],
+  "model_downloaded": false,
+  "training_started": false
+}

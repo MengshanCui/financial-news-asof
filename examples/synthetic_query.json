@@ -1,0 +1,17 @@
+{
+  "warning": "Synthetic example only; no real company or news content.",
+  "start": "2025-01-01T00:00:00Z",
+  "end": "2025-01-02T00:00:00Z",
+  "query": {
+    "id": "synthetic-demo",
+    "kind": "company",
+    "params": {
+      "symbols": [
+        "DEMO"
+      ],
+      "limit": 2,
+      "group_similar": false,
+      "filter_entities": false
+    }
+  }
+}

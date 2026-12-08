@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1280" viewBox="0 0 1200 1280" role="img" aria-labelledby="title desc">
+<title id="title">Financial News As-of | evidence + semantic retrieval</title>
+<desc id="desc">Author-owned collection and semantic-index extract; all demonstrations use invented inputs.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10" fill="#526781" /></marker></defs>
+<rect width="1200" height="1280" fill="#f5f7fc" />
+<text x="44" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#16253d">Financial News As-of | evidence + semantic retrieval</text>
+<text x="44" y="78" font-family="Arial,sans-serif" font-size="16" fill="#526781">Own implementation extract. Offline demos use invented versions, mock HTTP and lexical-vector fixtures.</text>
+<rect x="44" y="112" width="310" height="120" rx="12" fill="#e5efff" stroke="#bbcbe0" />
+<text x="62" y="140" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#16253d">Injected mock session</text>
+<text x="62" y="165" font-family="Arial,sans-serif" font-size="15" fill="#344966">Synthetic response pages</text>
+<text x="62" y="188" font-family="Arial,sans-serif" font-size="15" fill="#344966">No socket or provider calls</text>
+<text x="62" y="211" font-family="Arial,sans-serif" font-size="15" fill="#344966">Real client transport is optional</text>
+<rect x="428" y="112" width="310" height="120" rx="12" fill="#e5efff" stroke="#bbcbe0" />
+<text x="446" y="140" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#16253d">Bounded client</text>
+<text x="446" y="165" font-family="Arial,sans-serif" font-size="15" fill="#344966">Validate / redact / cache</text>
+<text x="446" y="188" font-family="Arial,sans-serif" font-size="15" fill="#344966">Reserve attempt before HTTP</text>
+<text x="446" y="211" font-family="Arial,sans-serif" font-size="15" fill="#344966">Failures and retries consume budget</text>
+<rect x="812" y="112" width="340" height="120" rx="12" fill="#e5efff" stroke="#bbcbe0" />
+<text x="830" y="140" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#16253d">Resumable collector</text>
+<text x="830" y="165" font-family="Arial,sans-serif" font-size="15" fill="#344966">Exact query + time intervals</text>
+<text x="830" y="188" font-family="Arial,sans-serif" font-size="15" fill="#344966">Persist page and result fingerprint</text>
+<text x="830" y="211" font-family="Arial,sans-serif" font-size="15" fill="#344966">Revalidate page one on resume</text>
+<path d="M354 172L428 172" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<path d="M738 172L812 172" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<rect x="44" y="310" width="310" height="120" rx="12" fill="#e5efff" stroke="#bbcbe0" />
+<text x="62" y="338" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#16253d">Immutable raw JSON</text>
+<text x="62" y="363" font-family="Arial,sans-serif" font-size="15" fill="#344966">Canonical envelope → SHA-256 name</text>
+<text x="62" y="386" font-family="Arial,sans-serif" font-size="15" fill="#344966">Observed time and safe parameters</text>
+<text x="62" y="409" font-family="Arial,sans-serif" font-size="15" fill="#344966">Read-time integrity / binding checks</text>
+<path d="M583 232L583 274" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<path d="M583 274L199 274" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<path d="M199 274L199 310" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<rect x="428" y="310" width="724" height="120" rx="12" fill="#e5efff" stroke="#bbcbe0" />
+<text x="446" y="338" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#16253d">Dedicated SQLite store</text>
+<text x="446" y="363" font-family="Arial,sans-serif" font-size="15" fill="#344966">Article UUID → observation versions → entities and query associations</text>
+<text x="446" y="386" font-family="Arial,sans-serif" font-size="15" fill="#344966">Request-attempt ledger + pagination jobs + raw response references</text>
+<text x="446" y="409" font-family="Arial,sans-serif" font-size="15" fill="#344966">Per-store collection lock; one collecting writer</text>
+<path d="M354 370L428 370" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<path d="M982 232L982 310" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<rect x="44" y="500" width="694" height="132" rx="12" fill="#e5efff" stroke="#bbcbe0" />
+<text x="62" y="528" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#16253d">Observed-as-of retrieval (default)</text>
+<text x="62" y="553" font-family="Arial,sans-serif" font-size="15" fill="#344966">Require published_at ≤ cutoff AND observed_at ≤ cutoff</text>
+<text x="62" y="576" font-family="Arial,sans-serif" font-size="15" fill="#344966">AND article first_seen_at ≤ cutoff; latest eligible version per UUID</text>
+<text x="62" y="599" font-family="Arial,sans-serif" font-size="15" fill="#344966">A later correction cannot replace an earlier as-of snapshot</text>
+<text x="62" y="622" font-family="Arial,sans-serif" font-size="15" fill="#344966">This proves visibility only relative to recorded collection observations.</text>
+<path d="M583 430L583 500" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<rect x="812" y="500" width="340" height="132" rx="12" fill="#fff2d9" stroke="#bbcbe0" />
+<text x="830" y="528" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#16253d">Diagnostic reconstruction</text>
+<text x="830" y="553" font-family="Arial,sans-serif" font-size="15" fill="#344966">Publication-only cutoff</text>
+<text x="830" y="576" font-family="Arial,sans-serif" font-size="15" fill="#344966">Explicit PIT_UNVERIFIED flag</text>
+<text x="830" y="599" font-family="Arial,sans-serif" font-size="15" fill="#344966">Never a verified historical view</text>
+<path d="M982 430L982 500" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<rect x="44" y="684" width="310" height="140" rx="12" fill="#e5efff" stroke="#bbcbe0" /><text x="62" y="712" font-family="Arial,sans-serif" font-size="18" fill="#16253d" font-weight="700">Explicit ArticleVersion records</text><text x="62" y="739" font-family="Arial,sans-serif" font-size="15" fill="#344966">NFC text + fallback field policy</text><text x="62" y="762" font-family="Arial,sans-serif" font-size="15" fill="#344966">Exact prepared-text SHA-256</text><text x="62" y="785" font-family="Arial,sans-serif" font-size="15" fill="#344966">No private archive adapter</text><rect x="428" y="684" width="310" height="140" rx="12" fill="#e5efff" stroke="#bbcbe0" /><text x="446" y="712" font-family="Arial,sans-serif" font-size="18" fill="#16253d" font-weight="700">Encoder interface</text><text x="446" y="739" font-family="Arial,sans-serif" font-size="15" fill="#344966">Default: lexical FakeEncoder</text><text x="446" y="762" font-family="Arial,sans-serif" font-size="15" fill="#344966">Optional: frozen local BGE</text><text x="446" y="785" font-family="Arial,sans-serif" font-size="15" fill="#344966">510-token chunks + weighted mean</text><rect x="812" y="684" width="340" height="140" rx="12" fill="#e5efff" stroke="#bbcbe0" /><text x="830" y="712" font-family="Arial,sans-serif" font-size="18" fill="#16253d" font-weight="700">Versioned vector checkpoints</text><text x="830" y="739" font-family="Arial,sans-serif" font-size="15" fill="#344966">Float32 L2 vectors + exact reuse</text><text x="830" y="762" font-family="Arial,sans-serif" font-size="15" fill="#344966">Atomic save / failed-work resume</text><text x="830" y="785" font-family="Arial,sans-serif" font-size="15" fill="#344966">Model namespace + writer lock</text><path d="M354 754L428 754" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" /><path d="M738 754L812 754" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" /><rect x="44" y="904" width="694" height="140" rx="12" fill="#e5efff" stroke="#bbcbe0" /><text x="62" y="932" font-family="Arial,sans-serif" font-size="18" fill="#16253d" font-weight="700">Cutoff-first exact cosine retrieval</text><text x="62" y="959" font-family="Arial,sans-serif" font-size="15" fill="#344966">Observed default: publication, version, first-seen and association ≤ cutoff</text><text x="62" y="982" font-family="Arial,sans-serif" font-size="15" fill="#344966">Latest qualifying version per article; unusable latest does not fall back</text><text x="62" y="1005" font-family="Arial,sans-serif" font-size="15" fill="#344966">Ticker and publication-window filters precede cosine ranking</text><rect x="812" y="904" width="340" height="140" rx="12" fill="#fff2d9" stroke="#bbcbe0" /><text x="830" y="932" font-family="Arial,sans-serif" font-size="18" fill="#16253d" font-weight="700">Explicit scope boundaries</text><text x="830" y="959" font-family="Arial,sans-serif" font-size="15" fill="#344966">FakeEncoder is not quality evidence</text><text x="830" y="982" font-family="Arial,sans-serif" font-size="15" fill="#344966">Real BGE / GPU not run here</text><text x="830" y="1005" font-family="Arial,sans-serif" font-size="15" fill="#344966">Calendar / forecast code excluded</text><path d="M982 824L982 866L391 866L391 904" stroke="#526781" stroke-width="2" fill="none" marker-end="url(#arrow)" /><rect x="44" y="1112" width="1108" height="120" rx="12" fill="#ece8ff" stroke="#bbcbe0" /><text x="62" y="1140" font-family="Arial,sans-serif" font-size="18" fill="#16253d" font-weight="700">Verified locally; no live corpus published</text><text x="62" y="1167" font-family="Arial,sans-serif" font-size="15" fill="#344966">29 offline contracts: 12 collection + 17 semantic; two invented-data demos. CI example remains inactive.</text><text x="62" y="1190" font-family="Arial,sans-serif" font-size="15" fill="#344966">Recorded observations are not external availability attestation. Published proxy stays unverified.</text><text x="62" y="1213" font-family="Arial,sans-serif" font-size="15" fill="#344966">No claim of global news recall, learned BGE relevance or financial predictability.</text></svg>

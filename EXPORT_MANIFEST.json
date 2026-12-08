@@ -1,0 +1,130 @@
+{
+  "prepared_on": "2026-12-08",
+  "scope": "public code and synthetic examples only",
+  "files": {
+    ".gitignore": {
+      "sha256": "c9c78b34551bb9ef187b92f1c5cf8a5f07edb3479216f3d3f7f2dc886abeb589",
+      "bytes": 234
+    },
+    "PROVENANCE.md": {
+      "sha256": "a532ee71f11158604ed54129cba26dcd96eca1c344d4b0b68e4f0b850f3228ff",
+      "bytes": 2895
+    },
+    "README.md": {
+      "sha256": "9a758b3effa7be5b6f919d5ce541116712fd05699aa11279575b56acaa51a39a",
+      "bytes": 8164
+    },
+    "VERIFICATION.md": {
+      "sha256": "58fa7804cb2c7fbaf3c90913204d033d0644e11cfe182ea814ef61f17bbd0254",
+      "bytes": 2811
+    },
+    "docs/architecture.png": {
+      "sha256": "c991dafca717c22406f8f33be05e2aa5a9e48b91eb14ca049c66dcc228a0258a",
+      "bytes": 240298
+    },
+    "docs/architecture.svg": {
+      "sha256": "42fbb9bbb4589ca9a8c4e010c9a0acaa33b0a010e3c1dc18e6644e775053a576",
+      "bytes": 10366
+    },
+    "docs/ci-example.yml": {
+      "sha256": "ca2ad709bbb2942e3c8b7fef53abfc3353ec381578a0873ad442cbd6b260e982",
+      "bytes": 735
+    },
+    "docs/demo-output.json": {
+      "sha256": "6880afe91cdebb83881fc0e32566b446bd9b9a6d4a467d8ad032753020267f51",
+      "bytes": 410
+    },
+    "docs/semantic-demo-output.json": {
+      "sha256": "c1db1b8ae099287d48c8429847f1aefb503debdd1c1c6a368ec10d5ab52b9b7c",
+      "bytes": 1915
+    },
+    "docs/semantic-source-provenance.json": {
+      "sha256": "a202b71e9ed30e7a9a9844e68e1a44981442b76527ca7d2c80d75e8123729f33",
+      "bytes": 1428
+    },
+    "docs/test-output.txt": {
+      "sha256": "5b06d8e6e4ae5658a5fe4599cf0e3e56691655b855b7812f60072a6906c20f71",
+      "bytes": 4541
+    },
+    "examples/synthetic_query.json": {
+      "sha256": "1245914e1d3daa763adf6477e91e05b7a2492fb216f6b063c2341423aea73722",
+      "bytes": 357
+    },
+    "pyproject.toml": {
+      "sha256": "dcaf6f8f74d20e1dc8dbee7c8a1adef1ab2ac5d7bf7dc4b626faca4b79c28a9d",
+      "bytes": 618
+    },
+    "requirements.txt": {
+      "sha256": "dfc3047efd1ab0ba2e6299779b100c40cebba7f98ac7634dd0f1f788b7b3ad6c",
+      "bytes": 31
+    },
+    "src/financial_news_asof/__init__.py": {
+      "sha256": "0aa59d04c65614941eae62e1047a5e0cbd93965c88f8a802612f43cecf191364",
+      "bytes": 251
+    },
+    "src/financial_news_asof/client.py": {
+      "sha256": "c7f550540e8a7d0c851c89cf8e6d96b1ac334f1edd61a11abcd8b0727d2eaae6",
+      "bytes": 13613
+    },
+    "src/financial_news_asof/collector.py": {
+      "sha256": "63af45cfaf7c8998226b97e5fe5477c0fb0129ed556290c56cd0f99505303239",
+      "bytes": 22647
+    },
+    "src/financial_news_asof/common.py": {
+      "sha256": "7faa84fdd5ca454ec527a7e62987a320e9761030e09ad620999d09ea79943117",
+      "bytes": 1654
+    },
+    "src/financial_news_asof/demo.py": {
+      "sha256": "9d5d160483e61a76c68d130dd8cbf2f1db21938a5b0e64ccf2e6f6c85266d290",
+      "bytes": 2054
+    },
+    "src/financial_news_asof/semantic/__init__.py": {
+      "sha256": "ae79d87d6d99f7d8e4e9b887fca8a2d2ddcf413cf3b3e7f6523c021064cdf89e",
+      "bytes": 575
+    },
+    "src/financial_news_asof/semantic/demo.py": {
+      "sha256": "c96c78f045c2d6684861ff577e319887ff834dc123d805b30e5e3d4fcc9fe6ea",
+      "bytes": 2862
+    },
+    "src/financial_news_asof/semantic/encoder.py": {
+      "sha256": "1045eb380caca7427a9f47803970ae7eb7a8c8b83411933f80235d85bca276ae",
+      "bytes": 11344
+    },
+    "src/financial_news_asof/semantic/fake.py": {
+      "sha256": "9cfba81a5394928e50c3f9cb65a16b7846b6805048ca2730ce8a3ca998bcc5d9",
+      "bytes": 1759
+    },
+    "src/financial_news_asof/semantic/index.py": {
+      "sha256": "38bc4a2b0ea1b0ca97a9e64563a5fc0fb42fa0903b7b34dd886cfceaa000ce50",
+      "bytes": 9600
+    },
+    "src/financial_news_asof/semantic/pipeline.py": {
+      "sha256": "6ba385822f5cc72dbe952c49369b0d35ce13476e9a2d44cf5d37350769cc41d4",
+      "bytes": 7597
+    },
+    "src/financial_news_asof/semantic/source.py": {
+      "sha256": "f4b3adc77d0f3417b4a39563456440564f288407566d4c19e3616729eab35e43",
+      "bytes": 6702
+    },
+    "src/financial_news_asof/semantic/store.py": {
+      "sha256": "7a5c8f009f3a63f0c817516e3983ef639fcc7cd5794b2549c7d028afdb9ede52",
+      "bytes": 11719
+    },
+    "src/financial_news_asof/storage.py": {
+      "sha256": "04227a2e36cd92369cc356d28c36675b9442951e546b7642bd8394b27ad25356",
+      "bytes": 26049
+    },
+    "src/financial_news_asof/synthetic.py": {
+      "sha256": "a288672129b9e986cb29c36ba3d2c4cb217affddc55cab54afeaeb8445394d16",
+      "bytes": 2790
+    },
+    "tests/test_pipeline.py": {
+      "sha256": "da6d2ed7dcfbaca30d9e6f322a2afb7fc14a9e5491e81eabdaea89aca8593ab3",
+      "bytes": 8445
+    },
+    "tests/test_semantic.py": {
+      "sha256": "573f03ad35c444922b685658b2437fc7cd18b46201b62260b519b4598e1477fa",
+      "bytes": 12382
+    }
+  }
+}

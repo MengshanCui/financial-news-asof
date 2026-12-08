@@ -1,0 +1,17 @@
+{
+  "input": "synthetic",
+  "real_network_calls": 0,
+  "first_run": "PARTIAL",
+  "first_halt": "RUN_BUDGET",
+  "resumed_run": "COMPLETE",
+  "requested_pages": [
+    1,
+    1,
+    2
+  ],
+  "visible_before_collection": 0,
+  "visible_after_collection": 3,
+  "title_before_revision": "Synthetic company update number 1",
+  "title_after_revision": "Synthetic corrected company update number one",
+  "versions": 6
+}

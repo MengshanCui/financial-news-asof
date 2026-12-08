@@ -1,0 +1,35 @@
+{
+  "original_implementation": "author-owned news_semantic_embeddings",
+  "source_modules": [
+    {
+      "original_module": "news_semantic_embeddings/encoder.py",
+      "original_sha256": "2fdc470e4c5fd63bc88f0a3064f2f0c85fb3e4c258e6be598be754bd8891af97"
+    },
+    {
+      "original_module": "news_semantic_embeddings/store.py",
+      "original_sha256": "9f9c03bd7c9ed9be60a499b54960a16a3f202e9fc69dd2a992a9f5d1b0ebb349"
+    },
+    {
+      "original_module": "news_semantic_embeddings/index.py",
+      "original_sha256": "dcbf35eb3acca3e5751e72c433c9ba504e4353cc3d81ee540e04a47a02ef2710"
+    },
+    {
+      "original_module": "news_semantic_embeddings/source.py",
+      "original_sha256": "82531b68473d6b9170eb49716b0f27b461f56974fbd19d605896ae2211626991"
+    },
+    {
+      "original_module": "news_semantic_embeddings/pipeline.py",
+      "original_sha256": "b556ff74ebce805e6fe8d8694a896f33bbc0f5880c69048c6f8aa3cced2ca39c"
+    }
+  ],
+  "private_archive_adapter_exported": false,
+  "original_database_or_news_copied": false,
+  "model_weights_or_tokenizer_copied": false,
+  "adaptations": [
+    "Require explicit local BGE snapshot; no model downloader.",
+    "Generic caller-supplied ticker and ArticleVersion boundary.",
+    "Public semantic index identity and conservative observed default.",
+    "Record iterator instead of private SQLite snapshot reader.",
+    "Exclude trading-calendar and forecasting adapters."
+  ]
+}
